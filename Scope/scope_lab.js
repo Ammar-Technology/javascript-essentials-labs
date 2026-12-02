@@ -29,7 +29,29 @@ function show(){
     }
     show();
     
-    console.log(functionVar); // Throws ReferenceError
-    console.log(functionLet); // Throws ReferenceError
-    console.log(functionConst); // Throws ReferenceError
+    // console.log(functionVar); // Throws ReferenceError
+    // console.log(functionLet); // Throws ReferenceError
+    // console.log(functionConst); // Throws ReferenceError
     
+// ==========================================
+// Practice Task: Block Scope & Reassignment
+// ==========================================
+
+{
+    let taskLet = "Initial let value";
+    const taskConst = "Initial const value";
+    var taskVar = "Initial var value";
+  
+    taskLet = "Reassigned let inside block";
+    console.log("Inside block - taskLet:", taskLet); 
+    
+    taskVar = "Reassigned var inside block";
+    console.log("Inside block - taskVar:", taskVar); 
+    
+   
+  }
+  
+  
+  taskVar = "Reassigned var outside block";
+  console.log("Outside block - taskVar:", taskVar); 
+  
