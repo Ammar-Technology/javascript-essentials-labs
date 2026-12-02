@@ -66,3 +66,31 @@ let isAuthenticated = true;
 let authenticationStatus = isAuthenticated ? "Authenticated" : "Not authenticated";
 
 console.log("Authentication Status:", authenticationStatus);
+
+
+
+
+// ==========================================
+// Practice Task: Dietary Services Authorization
+// ==========================================
+
+let personRole = "Employee";
+let dietaryMessage;
+
+switch (personRole) {
+  case "Employee":
+    dietaryMessage = "You are authorized to access Dietary Services.";
+    break;
+  case "Enrolled Member":
+    dietaryMessage = "You are authorized to access Dietary Services and one-on-one interaction with a dietician.";
+    break;
+  case "Subscriber":
+    dietaryMessage = "You are authorized to have partial access to facilitate Dietary Services only.";
+    break;
+  case "Non-Subscriber":
+  default:
+    dietaryMessage = "You need to enroll or at least subscribe first to avail of Dietary Services.";
+    break;
+}
+
+console.log("Dietary Services Status:", dietaryMessage);
